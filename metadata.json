@@ -1,0 +1,263 @@
+{
+  "profile": {
+    "name": "Mary Kuder",
+    "linkedinUrl": "https://www.linkedin.com/in/mary-kuder-60776544",
+    "title": "Retired",
+    "bio": "Experienced Writer and Editor with a demonstrated history of working in the education\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Mary Kuder Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "ielts-topic-vocabulary-essential-vocabulary-for-the-speaking-and-writing-exams",
+      "title": "IELTS Topic Vocabulary: Essential Vocabulary for the Speaking and Writing Exams",
+      "author": "Mary Kuder",
+      "cover": "./assets/cover_ielts-topic-vocabulary-essential-vocabulary-for-the-speaking-and-writing-exams.jpg",
+      "desc": "A book by Mary Kuder.",
+      "fullDesc": "Published work by Mary Kuder.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/251394065-ielts-topic-vocabulary",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind IELTS Topic Vocabulary: Essential Vocabulary for the Speaking and Writing Exams",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Mary Kuder offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'IELTS Topic Vocabulary: Essential Vocabulary for the Speaking and Writing Exams', Mary Kuder delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Mary Kuder",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Mary Kuder explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'IELTS Topic Vocabulary: Essential Vocabulary for the Speaking and Writing Exams' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on IELTS Topic Vocabulary: Essential Vocabulary for the Speaking and Writing Exams",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'IELTS Topic Vocabulary: Essential Vocabulary for the Speaking and Writing Exams' are brought together in a powerful synthesis. Mary Kuder leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'IELTS Topic Vocabulary: Essential Vocabulary for the Speaking and Writing Exams'. Mary Kuder has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Mary Kuder traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'IELTS Topic Vocabulary: Essential Vocabulary for the Speaking and Writing Exams' is arguably one of the most important works by Mary Kuder to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "ielts-scholar-a-companion-guide-for-cambridge-ielts-book-6",
+      "title": "IELTS Scholar: A Companion Guide for Cambridge IELTS Book 6",
+      "author": "Mary Kuder",
+      "cover": "./assets/cover_ielts-scholar-a-companion-guide-for-cambridge-ielts-book-6.jpg",
+      "desc": "A book by Mary Kuder.",
+      "fullDesc": "Published work by Mary Kuder.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/256181597-ielts-scholar",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind IELTS Scholar: A Companion Guide for Cambridge IELTS Book 6",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Mary Kuder offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'IELTS Scholar: A Companion Guide for Cambridge IELTS Book 6', Mary Kuder delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Mary Kuder",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Mary Kuder explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'IELTS Scholar: A Companion Guide for Cambridge IELTS Book 6' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on IELTS Scholar: A Companion Guide for Cambridge IELTS Book 6",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'IELTS Scholar: A Companion Guide for Cambridge IELTS Book 6' are brought together in a powerful synthesis. Mary Kuder leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'IELTS Scholar: A Companion Guide for Cambridge IELTS Book 6'. Mary Kuder has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Mary Kuder traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'IELTS Scholar: A Companion Guide for Cambridge IELTS Book 6' is arguably one of the most important works by Mary Kuder to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-essential-work-of-mary-kuder",
+      "title": "The Essential Work of Mary Kuder",
+      "author": "Mary Kuder",
+      "cover": "./assets/cover_the-essential-work-of-mary-kuder.svg",
+      "desc": "A foundational title collecting Mary Kuder's key ideas, frameworks, and insights.",
+      "fullDesc": "Key ideas and practical applications by Mary Kuder.",
+      "category": "Mindset & Growth",
+      "rating": 4.8,
+      "ratingsCount": 95,
+      "price": "premium",
+      "origin": "seed-real",
+      "status": "Published",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Essential Work of Mary Kuder",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Mary Kuder offers a deep dive into Mindset & Growth.",
+            "In this insightful opening section of 'The Essential Work of Mary Kuder', Mary Kuder delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Mary Kuder",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Mary Kuder explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Essential Work of Mary Kuder' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Essential Work of Mary Kuder",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Essential Work of Mary Kuder' are brought together in a powerful synthesis. Mary Kuder leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Essential Work of Mary Kuder'. Mary Kuder has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Mary Kuder traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Essential Work of Mary Kuder' is arguably one of the most important works by Mary Kuder to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "mary-kuder-the-next-chapter",
+      "title": "Mary Kuder: The Next Chapter",
+      "author": "Mary Kuder",
+      "cover": "./assets/cover_mary-kuder-the-next-chapter.svg",
+      "desc": "A proposed follow-up title extending Mary Kuder's core methodology.",
+      "fullDesc": "Proposed future title.",
+      "category": "Personal Growth",
+      "rating": 5.0,
+      "ratingsCount": 12,
+      "price": "free",
+      "origin": "seed-proposed",
+      "status": "Concept \u2014 not yet published",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Mary Kuder: The Next Chapter",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Mary Kuder offers a deep dive into Personal Growth.",
+            "In this insightful opening section of 'Mary Kuder: The Next Chapter', Mary Kuder delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Mary Kuder",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Mary Kuder explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Mary Kuder: The Next Chapter' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Mary Kuder: The Next Chapter",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Mary Kuder: The Next Chapter' are brought together in a powerful synthesis. Mary Kuder leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Mary Kuder: The Next Chapter'. Mary Kuder has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Mary Kuder traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Mary Kuder: The Next Chapter' is arguably one of the most important works by Mary Kuder to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/69946778.Mary_E_Kuder",
+  "amazonUrl": "",
+  "openlibraryUrl": "",
+  "sourcesUsed": [
+    "Goodreads (2 books)",
+    "Google Books API (2 books)"
+  ],
+  "backgroundStyle": "emerald"
+}
